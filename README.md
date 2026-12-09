@@ -1,6 +1,7 @@
 # HR Analytics Dashboard- PowerBI
 
-![Screenshot]("https://github.com/user-attachments/assets/ec934dce-f597-4a96-8a51-8211cb343eba" />)
+![Screenshot](https://github.com/user-attachments/assets/94e7b92a-0db3-46d9-b8d2-d2b821ae054c)
+
 
 
 This project aims to provide insights into HR analytics using Power BI. The dashboard helps to visualize key HR metrics, such as employee count, attrition rate, average age, average salary, job satisfaction, and more. 
